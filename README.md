@@ -51,3 +51,9 @@ This project is licensed under the **MIT License** - see the [`LICENSE`](LICENSE
 
 Developed with ❤️ by **Aman Kumar Ranjan (23010301)** for **NIH ROORKEE (Got of India)**.
 =======
+
+## Research scope and reproducibility
+
+The Streamlit application uses `pipeline.py` for seasonal modeling and `rag/` for retrieval-related components. Uploaded data and forecast scenarios should be evaluated with chronological splits.
+
+Install `requirements.txt` and run `streamlit run app.py`. Review the input validation and data requirements in the application before uploading data.
